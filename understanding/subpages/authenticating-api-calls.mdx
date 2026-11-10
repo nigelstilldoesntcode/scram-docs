@@ -17,7 +17,7 @@ Scram supports the following authentication methods on outgoing APIs:
 | Basic | Username and password. The password is stored as a secret. |
 | HTTP Token | Token-based auth. Scram assumes Bearer and sends the token as an `Authorization: Bearer <token>` header. The token is stored as a secret. |
 | API Key | A named key. You choose where it is sent and specify its name. The key value is stored as a secret. |
-| OAuth2 | Not yet implemented. |
+| OAuth2 | Supported (authorization code flow). Each app user connects their own account, and Scram stores and refreshes their access token, so calls are made on that user's behalf. Use this for per-user APIs such as Google Drive, Gmail and Calendar. |
 | OpenID Connect | Not yet implemented. |
 
 ---
